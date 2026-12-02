@@ -1,0 +1,9 @@
+[project]
+name = "qualtran-qpu"
+version = "0.1.0"
+description = "Q\u1d1c\u1d00\u029f\u1d1b\u0280\u1d00\u0274 is a Python library for expressing and analyzing Fault Tolerant Quantum algorithms. \u2014 adapter for qpu.uuidna.com"
+requires-python = ">=3.9"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"

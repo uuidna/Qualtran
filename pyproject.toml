@@ -1,9 +1,10 @@
 [project]
 name = "qualtran-qpu"
 version = "1.1.1"
-description = "Q\u1d1c\u1d00\u029f\u1d1b\u0280\u1d00\u0274 is a Python library for expressing and analyzing Fault Tolerant Quantum algorithms. \u2014 adapter for qpu.uuidna.com"
+description = "Q\u1d1c\u1d00\u029f\u1d1b\u0280\u1d00\u0274 is a Python library for expressing and analyzing Fault Tolerant Quantum algorithms. \u2014 local adapter over upstream Qualtran"
 license = { text = "CC-BY-NC-ND-4.0" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
+dependencies = ["qualtran>=0.7"]
 
 [build-system]
 requires = ["setuptools"]

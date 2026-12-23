@@ -4,13 +4,11 @@ Qᴜᴀʟᴛʀᴀɴ is a Python library for expressing and analyzing Fault Toler
 
 - **Upstream model**: <https://github.com/quantumlib/Qualtran>
 - **Primary language**: Python
-- **QPU endpoint**: <https://qpu.uuidna.com/api/mcp>
-- **QPU tools**: `fault-tolerant-design`
-- **QPU register address**: `86183bcf-dee5-7a51-9a2e-95b3dbe7e42e`
+- **Computed by**: the upstream `qualtran` package, locally (`resource_counts`: toffoli, qft, grover, shor); no network call
 
 ## Test
 
 ```bash
-npm run test:native   # PYTHONPATH=src python3 -m unittest discover -s tests -v
+npm run test:native   # PYTHONPATH=src ${PYTHON:-python3} -m unittest discover -s tests -v (Python ≥ 3.10 with qualtran installed)
 npm test              # node --test tests/adapter.test.ts
 ```

@@ -1,6 +1,5 @@
-"""Qualtran adapter for https://qpu.uuidna.com/api/mcp."""
+"""Qualtran adapter: resource counts computed locally with upstream Qualtran."""
 
-from .mcp_client import DEFAULT_ENDPOINT, call_tool
-from .adapter import REPOSITORY, quantumlib_metadata, resource_counts
+from .adapter import CIRCUITS, REPOSITORY, quantumlib_metadata, resource_counts
 
-__all__ = ["DEFAULT_ENDPOINT", "REPOSITORY", "call_tool", "quantumlib_metadata", "resource_counts"]
+__all__ = ["CIRCUITS", "REPOSITORY", "quantumlib_metadata", "resource_counts"]
